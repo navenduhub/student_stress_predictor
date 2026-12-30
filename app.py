@@ -25,7 +25,7 @@ st.markdown(
 
 @st.cache_resource
 def load_files():
-    model = joblib.load(HERE / "student_stress_level.pkl")
+    model = joblib.load(HERE / "student stress level.pkl")
     scaler = joblib.load(HERE / "scaler.pkl")
     return model, scaler
 
